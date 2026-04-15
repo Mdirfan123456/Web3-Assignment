@@ -3,7 +3,7 @@ import io from "socket.io-client";
 import ReactPlayer from "react-player";
 import "./App.css";
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5001";
+const API_BASE_URL = import.meta.env.VITE_API_URL;
 const socket = io(API_BASE_URL);
 const VIDEO_CONTROL_ROLES = new Set(["host", "moderator"]);
 const MANAGED_ROLES = ["moderator", "participant", "viewer"];
